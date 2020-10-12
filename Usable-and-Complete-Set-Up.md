@@ -36,6 +36,7 @@ The lid has an about 0.75" x 1.5" rectangle in the middle of it cut using a box 
 ![](https://github.com/aniljp97/My-Water-Alarm/blob/main/Images/box%20top%20hole.jpg)
 
 # Complete Setup
+You can see the use of the buttons in the sticky notes.
 ![](https://github.com/aniljp97/My-Water-Alarm/blob/main/Images/complete%20set%20up.jpg)
 
 # Code
@@ -47,10 +48,18 @@ All code is well commented and methods are explained. You can see the source cod
 ### Loop
 ![](https://github.com/aniljp97/My-Water-Alarm/blob/main/Images/loop%20code%20SC.png)
 
-# Quick Fixes
+# Notes for Use
+If the product loses power, when it is turned back on the setup() code is run again. In this possible situation, suggestions are to leave empty cup/glass on the scale at all times because the scale is zeroed on power up. Also the set alarm time will go to default if powered back up so setting the global variables ALARM_HOUR and ALARM_MINUTE to what you want as default time.
+
+Use the right side button with a tap to check if the alarm is set if you are not sure.  Make sure the hold the right side button for 2 seconds to zero-out the scale with the empty glass/cup that you are using to hold the water.
+
+When is set alarm time mode by holding the left-side button for 2 seconds, you are changing the hours and then the minute. Whatever digit you are changing will be solid and all other digits will be blinking. Confirm a digit by tapping the right-side button and select the number with the left-side button. When confirming the minutes, the full set time should blink 3 times before going back to the current time.
+
+NOTE: the current real time displays in 12-hour format, but when setting the alarm time, your selecting in 24-hour format. This is because the lack of being able to distinguish between pm and am. 
+
 # Conclusion
 ### Project State
-Works great and perfect so far. Fully usable and no maintenance needed. Exceeded expectations for compactness. 
+Works great and perfect so far. Fully usable and no maintenance needed. Very compact. 
 
 ### Next Steps
-Could be made more portable by having less total wiring and/or having a larger container. Note: with a second lid, could fully close the container while holding all materials in the box and lid compartment. Going to keep note of long-term stability and continue testing.  Fix lagging first rep reads.
+Could be made more portable by having less total wiring since a breadboard was used. Going to keep note of long-term stability and continue testing.
