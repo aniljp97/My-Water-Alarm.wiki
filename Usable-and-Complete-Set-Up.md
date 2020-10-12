@@ -22,10 +22,18 @@ This wiki's main purpose to overview the make up of this projects code and hardw
 * USB charging block
  
 # Wiring
-![](https://github.com/aniljp97/My-Water-Alarm/blob/main/Images/complete%20set%20up.jpg)
+![](https://github.com/aniljp97/My-Water-Alarm/blob/main/Images/wiring%20table.png)
 
 # Container
-Cheap plastic box with lid about 4" x 3" x 1.5" dimensions.  A 0.5 diameter hole is drilled into each side. Out of the right side hole the wires of the digit display, the piezo buzzer, and the scale come through. The left side hole has the power/Arduino Nano cable coming through it. 
+Cheap plastic box with lid about 4" x 3" x 1.5" dimensions.  
+
+A 0.5 diameter hole is drilled into each side. Out of the right side hole the wires of the digit display, the piezo buzzer, and the scale come through. 
+![](https://github.com/aniljp97/My-Water-Alarm/blob/main/Images/box%20rightside%20hole.jpg)
+
+The left side hole has the power/Arduino Nano cable coming through it.
+
+The lid has an about 0.75" x 1.5" rectangle in the middle of it cut using a box cutter.
+![](https://github.com/aniljp97/My-Water-Alarm/blob/main/Images/box%20top%20hole.jpg)
 
 # Code
 ### Setup  
