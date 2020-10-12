@@ -64,5 +64,5 @@ Works great and perfect so far. Fully usable and no maintenance needed. Very com
 ### Next Steps
 Could be made more portable by having less total wiring since a breadboard was used. Going to keep note of long-term stability and continue testing.
 
-#Problems and Code Changes To Fix Problems
+# Problems and Code Changes To Fix Problems
 The alarm would go off for 8 seconds and stop by itself even when the alarm status is OFF. This is due to the lack of the conditional in the loop() function to check if the alarm is armed while also checking if the alarm's set time matches the current real time. [Here](https://github.com/aniljp97/My-Water-Alarm/commit/daa87638e19459480f94d3012e5a3c2624a8a813#diff-8e1d0b47b8c14d332ec54a50a5d41df5) are the few code changes made including the adding of a global variable and other code changes made accordingly.
