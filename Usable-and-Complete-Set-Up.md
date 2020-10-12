@@ -5,6 +5,8 @@ This creation is a basic alarm clock attached to a scale that you set a glass/cu
 It features 2 buttons which can control 4 features: cycle brightness of the display, set alarm time, check if the alarm is armed by reading the weight on the scale, zero-out/tare the scale with the current weight on it. These features are accessed by taps and 2 second holds of the buttons. The display is, outside of access of features displaying, shows the current time using a Real Time Clock so even through loss of power, the time will never need to be set to the proper time. The alarm sound uses a single Piezo buzzer. The modules are controlled by a Arduino Uno.
 
 # Purpose
+Wanted to make an alarm that was not so easily snoozed and promotes a healthy habit of hydrating in the morning.
+
 This wiki's main purpose to overview the make up of this projects code and hardware and to make use and understanding of this creation easier.
 
 # Materials
