@@ -32,13 +32,20 @@ A 0.5 diameter hole is drilled into each side. Out of the right side hole the wi
 
 The left side hole has the power/Arduino Nano cable coming through it.
 
-The lid has an about 0.75" x 1.5" rectangle in the middle of it cut using a box cutter.
+The lid has an about 0.75" x 1.5" rectangle in the middle of it cut using a box cutter.  This will feed the 2 buttons connected to a small PCB board which have male wires soldered to it on the back side. The PCB board is connected to the lid with 2 sided tape. 
 ![](https://github.com/aniljp97/My-Water-Alarm/blob/main/Images/box%20top%20hole.jpg)
 
+# Complete Setup
+![](https://github.com/aniljp97/My-Water-Alarm/blob/main/Images/complete%20set%20up.jpg)
+
 # Code
-### Setup  
+All code is well commented and methods are explained. You can see the source code [here](https://github.com/aniljp97/My-Water-Alarm/blob/main/Source%20Code/MY_water_alarm.ino).
+### Setup
+
+![](https://github.com/aniljp97/My-Water-Alarm/blob/main/Images/setup%20code%20SC.png)
 
 ### Loop
+![](https://github.com/aniljp97/My-Water-Alarm/blob/main/Images/loop%20code%20SC.png)
 
 # Quick Fixes
 # Conclusion
